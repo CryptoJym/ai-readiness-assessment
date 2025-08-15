@@ -323,7 +323,6 @@ export function AssessmentResults({ responses, onRetake }: AssessmentResultsProp
                   />
                   <PolarRadiusAxis 
                     domain={[0, 5]} 
-                    ticks={[1, 2, 3, 4, 5]}
                     tick={{ fontSize: 12 }}
                   />
                   <Radar
